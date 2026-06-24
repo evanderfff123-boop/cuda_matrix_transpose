@@ -1,0 +1,4 @@
+add_executable(transpose_correctness_test correctness_test.cu)
+target_link_libraries(transpose_correctness_test PRIVATE transpose_kernels)
+
+add_test(NAME transpose_correctness COMMAND transpose_correctness_test)

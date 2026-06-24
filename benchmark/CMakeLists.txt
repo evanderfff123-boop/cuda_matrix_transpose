@@ -1,0 +1,2 @@
+add_executable(transpose_benchmark benchmark.cu)
+target_link_libraries(transpose_benchmark PRIVATE transpose_kernels)

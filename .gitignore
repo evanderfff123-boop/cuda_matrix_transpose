@@ -1,0 +1,6 @@
+/build/
+/docs/benchmark_results.csv
+/docs/images/*.png
+*.o
+*.a
+compile_commands.json
